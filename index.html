@@ -3,7 +3,7 @@
 <head>
 	<meta charset="utf-8">
 	
-	<title>Sigende titel</title>
+	<title>Portfolio</title>
 	
 	<meta name="robots" content="All">
 	<meta name="author" content="Udgiver">
@@ -16,8 +16,147 @@
 
 <body>
 
+<!--Menu-->
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            ♡ Portfolio
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="Projekter.html">Projekter</a></li>
+            <li><a href="Om%20mig.html">Om mig</a></li>
+            <li><a href="CV.html">CV</a></li>
+            <li><a href="Kontakt.html">Kontakt</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<!--Pølsehund-->
+<img src="images/Pølsehund.png" class="dog" id="dog">
+
+<!--Hundeskål-->
+<img src="images/Hundeskål.png" class="bowl">
+
+<!--Mappebillede-->
+<div class="hero">
+<img class="portfolio-img" src="images/Mappe.png">
+</div>
+
+<!--Figurer på mappe-->
+<img class="pink" src="images/Pink%20figur.png">
+<img class="blue" src="images/Blå%20figur.png">
+
+<!--Mellemrum-->
+<div class="spacer"></div>
+
+<!--om mig-->
+<section class="about">
+
+    <div class="about-header">
+        <h1>ABOUT ME</h1>
+        <span>Om mig</span>
+    </div>
+
+    <div class="about-content">
+        <img src="images/mig.png">
+    </div>
+
+    <button class="about-btn" onclick="window.location.href='Om mig.html'">
+        Læs mere her
+    </button>
+
+</section>
+
+<!--Mellemrum-->
+<div class="spacer"></div>
+
+<!--værktøjer-->
+<section class="tools">
+    <h2>Værktøjer</h2>
+
+    <div class="tools-grid">
+
+        <div class="tool">
+            <div class="folder">
+                <img src="images/ProCreate.png">
+            </div>
+            <p>Procreate</p>
+        </div>
+
+        <div class="tool">
+            <div class="folder">
+                <img src="images/Illustrator.png">
+            </div>
+            <p>Illustrator</p>
+        </div>
+
+        <div class="tool">
+            <div class="folder">
+                <img src="images/Lightroom.png">
+            </div>
+            <p>Lightroom</p>
+        </div>
+
+        <div class="tool">
+            <div class="folder">
+                <img src="images/GoogleTools.png">
+            </div>
+            <p>Google Workspace</p>
+        </div>
+
+        <div class="tool">
+            <div class="folder">
+                <img src="images/Phpstorm.png">
+            </div>
+            <p>Phpstorm</p>
+        </div>
+
+        <div class="tool">
+            <div class="folder">
+                <img src="images/Figma.png">
+            </div>
+            <p>Figma</p>
+        </div>
 
 
+    </div>
+</section>
+
+<!--footer-->
+<footer class="footer">
+
+    <div class="footer-left">
+        <p class="name">Natasja Borch Jensen</p>
+        <p>Tlf. 29851227</p>
+        <p>natasjaborch@gmail.com</p>
+
+
+        <div class="socials">
+            <a href="https://www.facebook.com/natasja.borchjensen/"><img src="images/Facebook.png"></a>
+            <a href="https://www.instagram.com/natasja_borch/"><img src="images/instagram.png"></a>
+            <a href="https://www.linkedin.com/in/natasja-jensen-78b345381/"><img src="images/linkedin.png"></a>
+        </div>
+    </div>
+
+    <div class="footer-right">
+        <p class="footer-title">Gå til</p>
+        <ul>
+            <li><a href="Projekter.html">Projekter</a></li>
+            <li><a href="Om mig.html">Om mig</a></li>
+            <li><a href="CV.html">CV</a></li>
+            <li><a href="Kontakt.html">Kontakt</a></li>
+        </ul>
+    </div>
+
+</footer>
+
+<p class="copyright">© 2026 Natasja Borch Jensen</p>
+
+
+
+<script src="app.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
