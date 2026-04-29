@@ -98,7 +98,6 @@ body {
   left: 0;
 
   height: 200px;
-  z-index: 10;
   transform: translateY(80px);
 }
 
@@ -109,6 +108,7 @@ body {
   justify-content: center;
   align-items: center;
   height: auto;
+  position: relative;
 }
 
 .portfolio-img {
@@ -187,7 +187,6 @@ body {
    background: #e9e3cf;
    padding: 100px 40px;
    position: relative;
-   Z-INDEX: -999;
  }
 
  .about-header {
@@ -222,7 +221,6 @@ body {
    padding: 12px 20px;
    border-radius: 10px;
    cursor: pointer;
-     z-index: 9999;
  }
 
  .about-btn:hover {
@@ -252,6 +250,7 @@ body {
 
 .folder {
   transition: transform 0.3s ease;
+  display: block;
 }
 
 .folder:hover {
@@ -353,14 +352,86 @@ body {
 }
 
 /* Projekter */
-.commingsoon {
-  display: block;
-  margin: 100px auto; 
-  max-width: 800px;
-  width: 100%;.stack {
-  height: auto;  width: 100%;
-}}
+.hero {
+  position: relative;
+  height: 800px;
+}
 
+/* STOR TEKST */
+.title-main {
+  position: absolute;
+  top: 0;
+  left: 50%;
+
+  font-size: 80px;
+  color: #4b341c;
+  margin: 0;
+
+  font-family: "Imperial Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* KAMERA (centreret) */
+.camera {
+  width: 70%;
+}
+
+
+
+.carousel {
+  width: 100%;
+  overflow: hidden;
+  text-align: center;
+}
+
+
+.slides {
+  display: flex;
+  gap: 20px;
+
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+
+  padding: 20px;
+}
+
+.slides img {
+  flex: 0 0 300px;
+  height: 500px;
+  object-fit: cover;
+
+  border-radius: 20px;
+  scroll-snap-align: center;
+}
+
+
+.arrows {
+  margin-top: 10px;
+}
+
+.arrows a {
+  display: inline-block;
+  margin: 0 10px;
+
+  width: 40px;
+  height: 40px;
+
+  background: #8c7b6a;
+  color: white;
+
+  border-radius: 50%;
+  line-height: 40px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.arrows a:hover {
+  background: #3b2f1c;
+}
+
+/* Om mig */
 
 .card {
   position: sticky;
