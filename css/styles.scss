@@ -211,7 +211,7 @@ body {
    opacity: 0.8;
  }
 
-
+ /* Knap om mig */
  .about-btn {
    position: absolute;
    right: 40px;
@@ -222,6 +222,7 @@ body {
    padding: 12px 20px;
    border-radius: 10px;
    cursor: pointer;
+     z-index: 9999;
  }
 
  .about-btn:hover {
